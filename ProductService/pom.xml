@@ -8,10 +8,10 @@
 		<version>4.0.5</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.seed</groupId>
-	<artifactId>product-service</artifactId>
+	<groupId>com</groupId>
+	<artifactId>ProductService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>product-service</name>
+	<name>ProductService</name>
 	<description>Basic spring boot demo</description>
 	<url/>
 	<licenses>
